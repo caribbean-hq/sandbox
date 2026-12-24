@@ -5,3 +5,25 @@
 @media(max-width:900px){.wrap{width:calc(100% - 40px)}.hero{gap:25px}.hero-art{min-height:440px}h1{font-size:59px}.beach-grid{gap:14px}.card-body{padding:20px 16px}.section-heading>p{max-width:150px}.roundel{right:12px;top:35px;width:90px;height:90px}.closing{padding:30px}footer{gap:20px}}
 @media(max-width:650px){.site-header{padding-block:23px}.brand{font-size:21px;padding-left:34px}.brand-sun{font-size:30px}.brand-note{font-size:7px;letter-spacing:2px}nav{gap:17px;font-size:11px}.hero{grid-template-columns:1fr;padding-top:25px;padding-bottom:42px;gap:32px}h1{font-size:64px}.hero-copy .eyebrow{font-size:9px}.lead{max-width:100%}.hero-art{min-height:390px;border-radius:46% 46% 5px 5px}.hero-caption{margin-top:22px}.intro{grid-template-columns:1fr;gap:22px;padding-block:35px}h2{font-size:35px}.section-heading{display:block}.section-heading>p{max-width:none;margin-top:16px}.beaches{padding-block:42px 32px}.beach-grid{grid-template-columns:1fr;gap:24px}.beach-art{height:245px}.card-body{padding:24px}.card-body>p:not(.tag){font-size:14px}.closing{padding:25px;flex-wrap:wrap;gap:18px}.closing>span{font-size:40px}.closing p{font-size:23px}.closing a{margin-left:0}footer{flex-wrap:wrap;gap:10px 25px;padding-block:25px}footer p{width:100%;order:3}footer>span{font-size:9px}.beach-note{font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* A native checkbox keeps the theme switch usable without JavaScript. */
+:root{color-scheme:light;--surface:#fffdf7;--panel:#e9ecdf;--tag:#946047;--button-text:#fff;--button-hover:#216157}
+:root:has(#dark-mode:checked){color-scheme:dark;--ink:#e4eee6;--muted:#b3c5bd;--paper:#102421;--orange:#f4a17e;--line:#39534b;--surface:#192f2a;--panel:#243d34;--tag:#e5b391;--button-text:#102421;--button-hover:#c1dece}
+.beach-card{background:var(--surface)}
+.closing{background:var(--panel)}
+.tag{color:var(--tag)}
+.button{color:var(--button-text)}
+.button:hover{background:var(--button-hover)}
+.skip-link{background:var(--surface)}
+/* Keep dark lettering on the original light-colored illustrations. */
+.art-label,.roundel,.airplane{color:#123f3b}
+.header-actions{display:flex;align-items:center;gap:28px}
+.theme-toggle{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+.theme-toggle input{appearance:none;position:relative;width:40px;height:24px;margin:0;border:1px solid var(--muted);border-radius:20px;background:var(--panel);cursor:pointer;flex-shrink:0}
+.theme-toggle input::before{content:'';position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--ink)}
+.theme-toggle input:checked{background:var(--orange);border-color:var(--orange)}
+.theme-toggle input:checked::before{transform:translateX(16px);background:#102421}
+.theme-toggle input:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+@media(max-width:900px){.site-header{flex-wrap:wrap;gap:20px}.header-actions{flex-wrap:wrap;gap:12px 24px}}
+@media(max-width:650px){.header-actions{width:100%;justify-content:space-between}.theme-toggle{font-size:11px}}
+@media(forced-colors:active){.theme-toggle input{appearance:auto}.theme-toggle input::before{content:none}}
