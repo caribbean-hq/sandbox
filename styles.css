@@ -7,6 +7,9 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* A native checkbox keeps the theme switch usable without JavaScript. */
+.happy{background:linear-gradient(#c8e3d9 0 39%,#73cebe 39%,#218c91 100%)}
+.happy::before{width:260px;background:linear-gradient(145deg,#71925c,#315e48)}
+.happy::after{transform:rotate(12deg);bottom:-100px;left:-35px}
 :root{color-scheme:light;--surface:#fffdf7;--panel:#e9ecdf;--tag:#946047;--button-text:#fff;--button-hover:#216157}
 :root:has(#dark-mode:checked){color-scheme:dark;--ink:#e4eee6;--muted:#b3c5bd;--paper:#102421;--orange:#f4a17e;--line:#39534b;--surface:#192f2a;--panel:#243d34;--tag:#e5b391;--button-text:#102421;--button-hover:#c1dece}
 .beach-card{background:var(--surface)}
